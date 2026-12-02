@@ -12,7 +12,7 @@ const totalTimeTaken = "5.5 hours";
 // using the parseFloat property to hide the word values after the numbers
 const aveDrivingSpeed = totalDistance / parseFloat(totalTimeTaken); 
 const totalFuelCost = totalFuel * totalFuelAmount
-
+const totalLeftBudget = totalTripBudget - totalFuelCost
 
 // The Results:
 
@@ -20,4 +20,5 @@ const totalFuelCost = totalFuel * totalFuelAmount
 console.log(`The total average speed is ${Math.round(aveDrivingSpeed)} Km/h`);
 console.log(`The total liters of fuel is ${totalFuel} Liters`);
 console.log(`The total cost of fuel for the journey is ₦${totalFuelCost}`);
+console.log(`The total remaining budget after buying 50 Liters of fuel is ₦${totalLeftBudget} `);
 
